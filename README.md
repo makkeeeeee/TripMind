@@ -100,6 +100,7 @@ Set the value:
 
 ## Useful scripts
 - Backend: `./mvnw test`, `./mvnw spring-boot:run`
-- Web: `npm run dev`, `npm run build`, `npm run start`
+- Web: `npm run dev`, `npm run build`, `npm run start'.
+  
 
 
